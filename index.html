@@ -741,6 +741,14 @@
             <span data-i18n="demoSysTab3">Ön Muhasebe &amp; Finans</span>
             <span class="badge-pill" data-i18n="demoSysLive">Canlı Demo</span>
           </button>
+          <button class="system-tab-btn" data-system="exper">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <polyline points="9 12 11 14 15 10"/>
+            </svg>
+            <span data-i18n="demoSysTab4">Oto Ekspertiz (Exper Pro)</span>
+            <span class="badge-pill" data-i18n="demoSysLive">Canlı Demo</span>
+          </button>
         </div>
 
         <!-- Windows Desktop Window Mockup (Warehouse) -->
@@ -1502,6 +1510,68 @@
               </div>
               <div class="acc-banks-grid" id="accBanksGrid"></div>
             </div>
+          </div>
+        </div>
+
+        <!-- Windows Desktop Window Mockup (Poseidon Exper Pro Live Demo) -->
+        <div class="win-mockup win-mockup-wide fade-in" id="system-panel-exper" style="display: none;">
+          <div class="win-titlebar">
+            <div class="win-title-left">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <polyline points="9 12 11 14 15 10"/>
+              </svg>
+              <span data-i18n="experWinTitle">Poseidon Exper Pro - Oto Ekspertiz &amp; Raporlama Sistemi v2.5.3 [Canlı Demo]</span>
+            </div>
+            <div class="exper-bar-actions">
+              <button type="button" class="win-btn-sec exper-bar-btn" id="experReloadBtn" data-i18n="experReloadBtn">↻ Yenile</button>
+              <a
+                href="demos/exper-pro/index.html"
+                target="_blank"
+                rel="noopener"
+                class="win-btn-primary exper-bar-btn"
+                id="experFullBtn"
+                data-i18n="experOpenNewTab"
+              >↗ Tam Ekran / Yeni Sekmede Aç</a>
+              <div class="win-controls">
+                <span class="win-ctrl-btn minimize"></span>
+                <span class="win-ctrl-btn maximize"></span>
+                <span class="win-ctrl-btn close"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="win-stats-bar">
+            <div class="win-stat-item">
+              <span data-i18n="experStat1Label">Kasa Şablonları:</span>
+              <span class="win-stat-badge" data-i18n="experStat1Val">5 Araç Tipi</span>
+            </div>
+            <div class="win-stat-item">
+              <span data-i18n="experStat2Label">Şase &amp; Direk:</span>
+              <span class="win-stat-badge" data-i18n="experStat2Val">18 Nokta CAD</span>
+            </div>
+            <div class="win-stat-item">
+              <span data-i18n="experStat3Label">Airbag &amp; Güvenlik:</span>
+              <span class="win-stat-badge" style="color: #34d399;" data-i18n="experStat3Val">12 Nokta SRS</span>
+            </div>
+            <div class="win-stat-item">
+              <span data-i18n="experStat4Label">Kurumsal Çıktı:</span>
+              <span class="win-stat-badge" style="color: #38bdf8;" data-i18n="experStat4Val">White-Label A4 PDF</span>
+            </div>
+          </div>
+
+          <div class="exper-frame-wrap">
+            <div class="exper-loading-overlay" id="experLoadingOverlay">
+              <div class="exper-spinner"></div>
+              <span data-i18n="experLoadingText">Poseidon Exper Pro canlı demo yükleniyor...</span>
+            </div>
+            <iframe
+              id="experDemoFrame"
+              class="exper-frame"
+              data-src="demos/exper-pro/index.html"
+              title="Poseidon Exper Pro Canlı Demo"
+              loading="lazy"
+            ></iframe>
           </div>
         </div>
       </div>

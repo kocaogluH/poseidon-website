@@ -300,25 +300,67 @@ document.addEventListener("DOMContentLoaded", () => {
     toastTimer = setTimeout(() => toast.classList.remove("show"), 3200);
   }
 
-  // ===== 1. SYSTEM SWITCHER (Warehouse / Restaurant / Accounting) =====
+  // ===== 1. SYSTEM SWITCHER (Warehouse / Restaurant / Accounting / Exper Pro) =====
   const sysTabs = document.querySelectorAll(".system-tab-btn[data-system]");
   const sysPanels = {
     warehouse: document.getElementById("system-panel-warehouse"),
     restaurant: document.getElementById("system-panel-restaurant"),
     accounting: document.getElementById("system-panel-accounting"),
+    exper: document.getElementById("system-panel-exper"),
   };
+
+  const experFrame = document.getElementById("experDemoFrame");
+  const experOverlay = document.getElementById("experLoadingOverlay");
+  const experReloadBtn = document.getElementById("experReloadBtn");
+
+  function ensureExperFrameLoaded(forceReload = false) {
+    if (!experFrame) return;
+    const targetSrc = experFrame.getAttribute("data-src");
+    if (!targetSrc) return;
+    const currentSrc = experFrame.getAttribute("src");
+    if (!currentSrc || forceReload) {
+      if (experOverlay) experOverlay.classList.remove("hidden");
+      experFrame.setAttribute("src", targetSrc);
+    }
+  }
+
+  if (experFrame) {
+    experFrame.addEventListener("load", () => {
+      if (experFrame.getAttribute("src") && experOverlay) {
+        experOverlay.classList.add("hidden");
+      }
+    });
+  }
+
+  if (experReloadBtn) {
+    experReloadBtn.addEventListener("click", () => {
+      ensureExperFrameLoaded(true);
+    });
+  }
+
+  function activateSystemTab(target) {
+    if (!sysPanels[target]) return;
+    sysTabs.forEach((b) => b.classList.toggle("active", b.getAttribute("data-system") === target));
+    Object.entries(sysPanels).forEach(([key, panel]) => {
+      if (panel) panel.style.display = key === target ? "block" : "none";
+    });
+    if (target === "exper") {
+      ensureExperFrameLoaded(false);
+    }
+  }
 
   sysTabs.forEach((btn) => {
     btn.addEventListener("click", () => {
       const target = btn.getAttribute("data-system");
-      if (!sysPanels[target]) return;
-      sysTabs.forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
-      Object.entries(sysPanels).forEach(([key, panel]) => {
-        if (panel) panel.style.display = key === target ? "block" : "none";
-      });
+      if (target) activateSystemTab(target);
     });
   });
+
+  const urlParams = new URLSearchParams(window.location.search);
+  const requestedSystem = urlParams.get("system") || urlParams.get("demo");
+  if (requestedSystem && sysPanels[requestedSystem]) {
+    activateSystemTab(requestedSystem);
+  }
 
   function bindPanelMenubar(panelEl) {
     if (!panelEl) return;
