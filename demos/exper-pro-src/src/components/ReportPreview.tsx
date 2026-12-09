@@ -141,10 +141,6 @@ export const ReportPreview: React.FC<ReportPreviewProps> = ({
     (item) => item.status === 'warning' || item.status === 'fault'
   );
 
-  const handlePrint = () => {
-    window.print();
-  };
-
   const handlePackageChange = (nextPkg: PackageType) => {
     const defaults = getDefaultModuleSelectionForPackage(nextPkg, testSettings);
     onUpdateReport({
@@ -930,7 +926,6 @@ export const ReportPreview: React.FC<ReportPreviewProps> = ({
           <div className="flex flex-col items-end gap-1">
             <button
               type="button"
-              onClick={handlePrint}
               className="inline-flex items-center justify-center gap-2 rounded-xl bg-slate-900 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-slate-800"
             >
               <Printer className="h-4 w-4" />
