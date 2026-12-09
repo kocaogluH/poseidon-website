@@ -273,16 +273,25 @@ document.addEventListener("DOMContentLoaded", () => {
     "solar-system": "#f59e0b",
   };
 
+  const FIRST_VISIT_THEMES = ["ocean-video", "space-galaxy"];
   const rawCycleIdx = parseInt(
     localStorage.getItem("poseidon_theme_cycle_idx"),
     10
   );
-  const cycleIdx =
+  const hasCycleIdx =
     Number.isInteger(rawCycleIdx) &&
     rawCycleIdx >= 0 &&
-    rawCycleIdx < VALID_THEMES.length
-      ? rawCycleIdx
-      : Math.floor(Math.random() * VALID_THEMES.length);
+    rawCycleIdx < VALID_THEMES.length;
+  const cycleIdx = hasCycleIdx
+    ? rawCycleIdx
+    : Math.max(
+        0,
+        VALID_THEMES.indexOf(
+          FIRST_VISIT_THEMES[
+            Math.floor(Math.random() * FIRST_VISIT_THEMES.length)
+          ]
+        )
+      );
   const savedTheme = VALID_THEMES[cycleIdx];
   localStorage.setItem(
     "poseidon_theme_cycle_idx",
