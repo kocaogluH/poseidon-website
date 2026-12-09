@@ -1518,3 +1518,10 @@
     display: none;
   }
 }
+
+@media print {
+  .exper-frame-wrap,
+  #experDemoFrame {
+    display: none !important;
+  }
+}

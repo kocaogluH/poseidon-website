@@ -320,7 +320,9 @@ document.addEventListener("DOMContentLoaded", () => {
     const currentSrc = experFrame.getAttribute("src");
     if (!currentSrc || forceReload) {
       if (experOverlay) experOverlay.classList.remove("hidden");
-      experFrame.setAttribute("src", targetSrc);
+      const sep = targetSrc.includes("?") ? "&" : "?";
+      const nextSrc = forceReload ? `${targetSrc}${sep}_r=${Date.now()}` : targetSrc;
+      experFrame.setAttribute("src", nextSrc);
     }
   }
 
