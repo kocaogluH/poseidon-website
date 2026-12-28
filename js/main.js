@@ -1595,4 +1595,70 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   initAboutShowcase();
+
+  // ===== Ready Systems "Canlı Demo" Tab Jumper =====
+  document.querySelectorAll("[data-jump-system]").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      const sysKey = btn.getAttribute("data-jump-system");
+      const targetTab = document.querySelector(`.system-tab-btn[data-system="${sysKey}"]`);
+      if (targetTab) {
+        e.preventDefault();
+        targetTab.click();
+        const demosEl = document.getElementById("demos");
+        if (demosEl) {
+          demosEl.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      }
+    });
+  });
+
+  // ===== Zero-to-One Custom System WhatsApp Builder =====
+  const sectorChips = document.querySelectorAll("#sector-chips .builder-chip");
+  const needChips = document.querySelectorAll("#need-chips .builder-chip");
+  const customNoteInput = document.getElementById("custom-note");
+  const waPreviewEl = document.getElementById("wa-preview");
+  const waSendBtn = document.getElementById("wa-send-btn");
+
+  if (sectorChips.length && waPreviewEl && waSendBtn) {
+    const updateCustomWa = () => {
+      const activeSector = document.querySelector("#sector-chips .builder-chip.active");
+      const sector = activeSector ? activeSector.getAttribute("data-val") : "Belirtilmedi";
+      const needs = [];
+      needChips.forEach((c) => {
+        if (c.classList.contains("active")) needs.push(c.getAttribute("data-val"));
+      });
+      const needsText = needs.length ? needs.join(", ") : "Genel Bilgi";
+      const note = customNoteInput ? customNoteInput.value.trim() : "";
+
+      let msg =
+        `Merhaba Halil Bey, poseidonyazilim.com üzerinden ulaşıyorum.\n` +
+        `Sektör: ${sector}\n` +
+        `İhtiyaç: ${needsText}`;
+      if (note) msg += `\nNot: ${note}`;
+
+      waPreviewEl.textContent = msg;
+      waSendBtn.href = `https://wa.me/905316640705?text=${encodeURIComponent(msg)}`;
+    };
+
+    sectorChips.forEach((chip) => {
+      chip.addEventListener("click", () => {
+        sectorChips.forEach((c) => c.classList.remove("active"));
+        chip.classList.add("active");
+        updateCustomWa();
+      });
+    });
+
+    needChips.forEach((chip) => {
+      chip.addEventListener("click", () => {
+        chip.classList.toggle("active");
+        updateCustomWa();
+      });
+    });
+
+    if (customNoteInput) {
+      customNoteInput.addEventListener("input", updateCustomWa);
+    }
+
+    updateCustomWa();
+  }
 });

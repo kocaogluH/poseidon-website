@@ -3951,3 +3951,348 @@ html[data-theme="solar-system"] .lang-option.active {
   background: rgba(200, 155, 84, 0.22);
   color: #e2c086;
 }
+
+/* ==========================================================================
+   4 Ready Systems Showcase, Custom WhatsApp Builder & PDF Catalogs
+   (Theme-Adaptive across all dark, light, ocean, glass & cosmic themes)
+   ========================================================================== */
+.ready-systems-section {
+  padding: 80px 0 36px;
+  position: relative;
+  z-index: 2;
+}
+
+.ready-sys-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-top: 34px;
+}
+
+.ready-sys-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(16px) saturate(135%);
+  -webkit-backdrop-filter: blur(16px) saturate(135%);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: var(--shadow);
+  transition: border-color 0.22s ease, transform 0.22s ease, background 0.22s ease;
+}
+
+.ready-sys-card:hover {
+  background: var(--bg-card-hover);
+  border-color: var(--border-strong);
+  transform: translateY(-3px);
+}
+
+.ready-sys-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.ready-sys-tag {
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 32%, transparent);
+  color: var(--accent-light);
+}
+
+html[data-theme="studio-light"] .ready-sys-tag,
+html[data-theme="ocean-light"] .ready-sys-tag {
+  color: var(--accent);
+}
+
+.ready-sys-price {
+  font-weight: 800;
+  color: var(--text-primary);
+  font-size: 1rem;
+}
+
+.ready-sys-card h3 {
+  font-size: 1.32rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.ready-sys-card p {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.ready-sys-actions {
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ready-btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ready-btn {
+  padding: 8px 15px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  border: 1px solid var(--border-strong);
+  background: color-mix(in srgb, var(--text-primary) 6%, transparent);
+  color: var(--text-primary);
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.ready-btn:hover {
+  background: color-mix(in srgb, var(--text-primary) 14%, transparent);
+  border-color: var(--accent-light);
+}
+
+.ready-btn-accent {
+  background: color-mix(in srgb, var(--accent) 18%, transparent);
+  border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+  color: var(--accent-light);
+}
+
+html[data-theme="studio-light"] .ready-btn-accent,
+html[data-theme="ocean-light"] .ready-btn-accent {
+  color: var(--accent);
+}
+
+.ready-btn-accent:hover {
+  background: color-mix(in srgb, var(--accent) 28%, transparent);
+}
+
+/* Custom Zero-to-One WhatsApp Builder */
+.custom-builder-section {
+  padding: 64px 0;
+  position: relative;
+  z-index: 2;
+}
+
+.custom-builder-box {
+  background: var(--bg-card);
+  backdrop-filter: blur(18px) saturate(135%);
+  -webkit-backdrop-filter: blur(18px) saturate(135%);
+  border: 1px solid var(--border-strong);
+  border-radius: 22px;
+  padding: 34px 32px;
+  box-shadow: var(--shadow);
+}
+
+.custom-builder-head {
+  margin-bottom: 24px;
+}
+
+.custom-builder-head h2 {
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+  margin-bottom: 8px;
+  color: var(--text-primary);
+}
+
+.custom-builder-head p {
+  color: var(--text-secondary);
+  max-width: 680px;
+  font-size: 0.96rem;
+}
+
+.builder-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.builder-step-label {
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-light);
+  margin-bottom: 10px;
+  display: block;
+}
+
+html[data-theme="studio-light"] .builder-step-label,
+html[data-theme="ocean-light"] .builder-step-label {
+  color: var(--accent);
+}
+
+.builder-chip-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.builder-chip {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--win-input);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.builder-chip:hover {
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+.builder-chip.active {
+  background: color-mix(in srgb, var(--accent) 22%, transparent);
+  border-color: var(--accent);
+  color: var(--text-primary);
+}
+
+.builder-note-input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--win-input);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+.builder-note-input:focus {
+  border-color: var(--accent);
+}
+
+.wa-preview-box {
+  background: var(--win-bg);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.wa-preview-title {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #10b981;
+  font-weight: 700;
+}
+
+.wa-preview-text {
+  font-size: 0.86rem;
+  color: var(--text-primary);
+  background: color-mix(in srgb, var(--text-primary) 5%, transparent);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px;
+  line-height: 1.5;
+  min-height: 82px;
+  white-space: pre-line;
+}
+
+/* PDF Catalogs */
+.pdf-catalogs-section {
+  padding: 64px 0;
+  position: relative;
+  z-index: 2;
+}
+
+.pdf-cat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.pdf-cat-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(16px) saturate(135%);
+  -webkit-backdrop-filter: blur(16px) saturate(135%);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: var(--shadow);
+  transition: border-color 0.22s ease, transform 0.22s ease, background 0.22s ease;
+}
+
+.pdf-cat-card:hover {
+  background: var(--bg-card-hover);
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+}
+
+.pdf-cat-card.featured {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, var(--bg-card));
+}
+
+.pdf-cat-badge {
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: var(--accent-light);
+  text-transform: uppercase;
+}
+
+html[data-theme="studio-light"] .pdf-cat-badge,
+html[data-theme="ocean-light"] .pdf-cat-badge {
+  color: var(--accent);
+}
+
+.pdf-cat-card h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.pdf-cat-card p {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.pdf-cat-card a {
+  margin-top: auto;
+  padding-top: 10px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--accent-light);
+}
+
+html[data-theme="studio-light"] .pdf-cat-card a,
+html[data-theme="ocean-light"] .pdf-cat-card a {
+  color: var(--accent);
+}
+
+@media (max-width: 960px) {
+  .ready-sys-grid,
+  .builder-grid {
+    grid-template-columns: 1fr;
+  }
+}
