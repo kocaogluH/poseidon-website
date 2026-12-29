@@ -1596,17 +1596,49 @@ document.addEventListener("DOMContentLoaded", () => {
 
   initAboutShowcase();
 
-  // ===== Ready Systems "Canlı Demo" Tab Jumper =====
+  // ===== Mobile Live Demo Accordion & Ready Systems Tab Jumper =====
+  const demosSection = document.getElementById("demos");
+  const mobileDemoToggleBtn = document.getElementById("mobileDemoToggleBtn");
+  const mobileDemoToggleText = document.getElementById("mobileDemoToggleText");
+
+  function setMobileDemoExpanded(expanded) {
+    if (!demosSection) return;
+    demosSection.classList.toggle("mobile-demo-collapsed", !expanded);
+    if (mobileDemoToggleBtn) {
+      mobileDemoToggleBtn.setAttribute("aria-expanded", expanded ? "true" : "false");
+    }
+    if (mobileDemoToggleText) {
+      mobileDemoToggleText.textContent = expanded
+        ? "📱 Canlı Prototip Penceresini Gizle"
+        : "📱 Seçili Sistemin Canlı Prototipini Aç";
+    }
+  }
+
+  if (mobileDemoToggleBtn && demosSection) {
+    mobileDemoToggleBtn.addEventListener("click", () => {
+      const isCollapsed = demosSection.classList.contains("mobile-demo-collapsed");
+      setMobileDemoExpanded(isCollapsed);
+    });
+  }
+
+  document.querySelectorAll(".system-tab-btn").forEach((tabBtn) => {
+    tabBtn.addEventListener("click", () => {
+      if (window.innerWidth <= 768) {
+        setMobileDemoExpanded(true);
+      }
+    });
+  });
+
   document.querySelectorAll("[data-jump-system]").forEach((btn) => {
     btn.addEventListener("click", (e) => {
       const sysKey = btn.getAttribute("data-jump-system");
       const targetTab = document.querySelector(`.system-tab-btn[data-system="${sysKey}"]`);
       if (targetTab) {
         e.preventDefault();
+        setMobileDemoExpanded(true);
         targetTab.click();
-        const demosEl = document.getElementById("demos");
-        if (demosEl) {
-          demosEl.scrollIntoView({ behavior: "smooth", block: "start" });
+        if (demosSection) {
+          demosSection.scrollIntoView({ behavior: "smooth", block: "start" });
         }
       }
     });
