@@ -1,0 +1,604 @@
+/* ==========================================================================
+   POSEIDON TECHNOLOGIES — Phase 5 International Multilingual & RTL Styles
+   Supports: TR, EN, RU, AR (RTL + Cairo Font + Overflow Protection)
+   ========================================================================== */
+
+/* ---------- 1. Corporate 4-Language Selector Dropdown ---------- */
+.pt-lang-dropdown {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  background: transparent;
+  padding: 0;
+  border-radius: 9px;
+}
+
+.pt-lang-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 36px;
+  padding: 0 11px;
+  border-radius: 9px;
+  border: 1px solid #d5e0ec;
+  background: #ffffff;
+  color: #102a43;
+  font-family: inherit;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pt-lang-trigger:hover {
+  border-color: #147fc0;
+  background: #f5f8fc;
+}
+
+.pt-lang-dropdown.open .pt-lang-trigger {
+  border-color: #147fc0;
+  box-shadow: 0 0 0 3px rgba(20, 127, 192, 0.14);
+}
+
+.pt-lang-globe {
+  color: #147fc0;
+  flex-shrink: 0;
+}
+
+.pt-lang-current-code {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #102a43;
+}
+
+.pt-lang-current-name {
+  color: #475569;
+  font-weight: 500;
+}
+
+.pt-lang-chevron {
+  color: #64748b;
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.pt-lang-dropdown.open .pt-lang-chevron {
+  transform: rotate(180deg);
+}
+
+.pt-lang-dropdown--compact .pt-lang-trigger {
+  height: 32px;
+  padding: 0 9px;
+  font-size: 0.78rem;
+}
+
+.pt-lang-dropdown--compact .pt-lang-current-name {
+  display: none;
+}
+
+@media (max-width: 1180px) {
+  .site-header .pt-lang-current-name {
+    display: none;
+  }
+}
+
+@media (max-width: 1080px) {
+  .header-inner {
+    gap: 10px;
+  }
+  .nav-list {
+    gap: 2px;
+  }
+  .nav-link {
+    padding: 7px 7px;
+    font-size: 0.82rem;
+  }
+  html[lang="ru"] .header-inner {
+    gap: 6px;
+  }
+  html[lang="ru"] .brand-logo {
+    max-width: 136px;
+    height: auto;
+  }
+  html[lang="ru"] .nav-link {
+    padding: 5px 4px;
+    font-size: 0.72rem;
+  }
+  .header-actions {
+    gap: 6px;
+  }
+  .header-actions .btn {
+    padding: 7px 11px;
+    font-size: 0.8rem;
+  }
+  html[lang="ru"] .header-actions .btn {
+    padding: 5px 8px;
+    font-size: 0.72rem;
+  }
+  html[lang="ru"] .pt-lang-trigger {
+    height: 32px;
+    padding: 0 7px;
+    font-size: 0.75rem;
+  }
+}
+
+.pt-lang-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  inset-inline-end: 0;
+  min-width: 184px;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  background: #ffffff;
+  border: 1px solid #dbe4ef;
+  border-radius: 12px;
+  box-shadow: 0 16px 36px -8px rgba(16, 42, 67, 0.18), 0 4px 10px -2px rgba(16, 42, 67, 0.06);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-6px);
+  transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s ease;
+  z-index: 1200;
+}
+
+.pt-lang-dropdown.open .pt-lang-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.pt-lang-dropdown--up .pt-lang-menu {
+  top: auto;
+  bottom: calc(100% + 8px);
+  inset-inline-start: 0;
+  inset-inline-end: auto;
+  transform: translateY(6px);
+}
+
+.pt-lang-dropdown--up.open .pt-lang-menu {
+  transform: translateY(0);
+}
+
+.pt-lang-option {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 10px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #334155;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-align: start;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.pt-lang-option:hover,
+.pt-lang-option:focus-visible {
+  background: #f1f6fb;
+  color: #102a43;
+  outline: none;
+}
+
+.pt-lang-option.active {
+  background: #ebf5fc;
+  color: #102a43;
+  font-weight: 700;
+}
+
+.pt-lang-opt-code {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  padding: 2px 5px;
+  border-radius: 5px;
+  background: #f1f5f9;
+  color: #102a43;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.pt-lang-option.active .pt-lang-opt-code {
+  background: #147fc0;
+  color: #ffffff;
+}
+
+.pt-lang-opt-label {
+  flex: 1;
+}
+
+.pt-lang-option[data-lang-dir="rtl"] .pt-lang-opt-label {
+  font-family: "Cairo", "Inter", sans-serif;
+}
+
+.pt-lang-opt-check {
+  color: #147fc0;
+  opacity: 0;
+  flex-shrink: 0;
+}
+
+.pt-lang-option.active .pt-lang-opt-check {
+  opacity: 1;
+}
+
+/* ---------- 2. Arabic Typography & Full RTL Support ---------- */
+html[dir="rtl"] body {
+  font-family: "Cairo", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.7;
+}
+
+html[dir="rtl"] h1,
+html[dir="rtl"] h2,
+html[dir="rtl"] h3,
+html[dir="rtl"] h4,
+html[dir="rtl"] .hero-title,
+html[dir="rtl"] .section-title,
+html[dir="rtl"] .product-hero-title,
+html[dir="rtl"] .res-title {
+  font-family: "Cairo", "Plus Jakarta Sans", sans-serif;
+  letter-spacing: 0;
+}
+
+/* Keep technical LTR values readable inside RTL */
+html[dir="rtl"] [dir="ltr"],
+html[dir="rtl"] a[href^="tel:"],
+html[dir="rtl"] a[href^="mailto:"],
+html[dir="rtl"] .ec-sku,
+html[dir="rtl"] .ec-code,
+html[dir="rtl"] .ec-kds-timer {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+/* Never mirror logos, screenshots, QR codes, barcodes, or technical visuals */
+html[dir="rtl"] .brand-logo,
+html[dir="rtl"] .ec-brand-logo,
+html[dir="rtl"] .screen-card img,
+html[dir="rtl"] .product-hero-visual img,
+html[dir="rtl"] .cat-cover-img,
+html[dir="rtl"] .lb-image,
+html[dir="rtl"] .ec-qr,
+html[dir="rtl"] .ec-barcode,
+html[dir="rtl"] iframe {
+  transform: none !important;
+  direction: ltr;
+}
+
+/* Navigation & Header */
+html[dir="rtl"] .nav-link::after {
+  left: auto;
+  right: 12px;
+}
+
+html[dir="rtl"] .mobile-drawer {
+  left: 0;
+  right: auto;
+  border-left: none;
+  border-right: 1px solid var(--pt-border);
+  transform: translateX(-100%);
+}
+
+html[dir="rtl"] .mobile-drawer.open {
+  transform: translateX(0);
+}
+
+/* Product Pages RTL */
+html[dir="rtl"] .check-list li {
+  padding-left: 0;
+  padding-right: 28px;
+}
+
+html[dir="rtl"] .check-list li::before {
+  left: auto;
+  right: 0;
+}
+
+html[dir="rtl"] .scope-note,
+html[dir="rtl"] .doc-note {
+  border-left: none;
+  border-right: 4px solid var(--pt-ocean);
+  border-radius: 10px 4px 4px 10px;
+}
+
+html[dir="rtl"] .product-specs dt,
+html[dir="rtl"] .product-specs dd {
+  text-align: start;
+}
+
+html[dir="rtl"] .lb-prev {
+  left: auto;
+  right: 20px;
+}
+
+html[dir="rtl"] .lb-next {
+  right: auto;
+  left: 20px;
+}
+
+html[dir="rtl"] .lb-prev svg,
+html[dir="rtl"] .lb-next svg,
+html[dir="rtl"] .btn svg,
+html[dir="rtl"] .product-link svg,
+html[dir="rtl"] .breadcrumb-sep {
+  transform: scaleX(-1);
+}
+
+html[dir="rtl"] .pt-lang-globe,
+html[dir="rtl"] .pt-lang-chevron,
+html[dir="rtl"] .pt-lang-opt-check,
+html[dir="rtl"] .faq-trigger svg,
+html[dir="rtl"] .ec-brand-mark svg {
+  transform: none;
+}
+
+html[dir="rtl"] .faq-trigger {
+  text-align: right;
+}
+
+/* Resources Center RTL */
+html[dir="rtl"] .res-search-icon {
+  left: auto;
+  right: 14px;
+}
+
+html[dir="rtl"] .res-search-input {
+  padding: 0 42px 0 16px;
+}
+
+html[dir="rtl"] .doc-list li {
+  padding-left: 0;
+  padding-right: 18px;
+}
+
+html[dir="rtl"] .doc-list li::before {
+  left: auto;
+  right: 0;
+}
+
+html[dir="rtl"] .cat-cover-btn {
+  right: auto;
+  left: 12px;
+}
+
+/* Experience Center RTL */
+html[dir="rtl"] .ec-toast {
+  right: auto;
+  left: 24px;
+}
+
+html[dir="rtl"] .ec-table th,
+html[dir="rtl"] .ec-table td {
+  text-align: right;
+}
+
+html[dir="rtl"] .ec-Exper-lang-notice,
+html[dir="rtl"] .ec-exper-lang-notice[hidden] {
+  display: none;
+}
+
+.ec-exper-lang-notice {
+  text-align: start;
+}
+
+/* Experience Center Exper Pro Language Notice Banner */
+.ec-exper-lang-notice[hidden] {
+  display: none;
+}
+
+.ec-exper-lang-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #1e3a5f;
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+
+.ec-exper-lang-notice svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: #147fc0;
+}
+
+/* ---------- 3. Russian (RU) Overflow & Wrapping Protection ---------- */
+html[lang="ru"] .nav-link {
+  padding: 8px 10px;
+  font-size: 0.88rem;
+}
+
+html[lang="ru"] .btn {
+  min-height: 44px;
+  height: auto;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  text-align: center;
+  line-height: 1.3;
+}
+
+html[lang="ru"] .header-actions .btn {
+  min-height: 38px;
+  padding: 8px 14px;
+  font-size: 0.84rem;
+}
+
+html[lang="ru"] .ec-tab {
+  padding: 8px 11px;
+  font-size: 0.8rem;
+}
+
+html[lang="ru"] .res-filter-btn {
+  padding: 8px 13px;
+  font-size: 0.82rem;
+}
+
+html[lang="ru"] .card-title,
+html[lang="ru"] .product-title,
+html[lang="ru"] .doc-card-title {
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+/* ---------- 4. Accessibility: Focus Visibility & Reduced Motion ---------- */
+:focus-visible {
+  outline: 2px solid #147fc0;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* ---------- 5. CLS Stability Rules (Phase 6.1) ---------- */
+.site-header {
+  min-height: 76px;
+}
+
+.nav-link {
+  white-space: nowrap;
+}
+
+@media (max-width: 1080px) {
+  .nav-link {
+    white-space: normal;
+  }
+}
+
+.product-hero-visual img,
+.screen-card img {
+  height: auto;
+}
+
+.cat-cover {
+  aspect-ratio: 720 / 1018;
+}
+
+.res-controls {
+  min-height: 52px;
+}
+
+.ec-topbar {
+  min-height: 64px;
+}
+
+.ec-context-bar {
+  min-height: 78px;
+}
+
+@media (min-width: 921px) {
+  .product-lead {
+    min-height: 3.4em;
+  }
+}
+
+.ec-privacy-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: #f8fafc;
+  border: 1px solid #dbe4ef;
+  color: #475569;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+}
+
+.ec-privacy-bar svg {
+  flex-shrink: 0;
+  color: #147fc0;
+}
+
+/* Exper Pro Lazy Launch Gate (Phase 7.2 CLS & Mobile TBT Optimization) */
+.ec-exper-wrap {
+  position: relative;
+  min-height: 760px;
+}
+
+@media (max-width: 768px) {
+  .ec-exper-wrap {
+    min-height: 540px;
+  }
+}
+
+.ec-exper-gate {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 760px;
+  padding: 28px;
+  text-align: center;
+  background: #f8fafc;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  .ec-exper-gate {
+    min-height: 540px;
+    padding: 20px;
+  }
+}
+
+.ec-exper-gate[hidden] {
+  display: none;
+}
+
+.ec-exper-gate-img {
+  width: 100%;
+  max-width: 760px;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid #dbe4ef;
+  box-shadow: 0 18px 40px -12px rgba(16, 42, 67, 0.16);
+  margin-bottom: 22px;
+}
+
+.ec-exper-gate-body {
+  max-width: 580px;
+}
+
+.ec-exper-gate-body h2 {
+  margin: 0 0 8px;
+  font-size: 1.35rem;
+  color: #102a43;
+}
+
+.ec-exper-gate-body p {
+  margin: 0 0 18px;
+  font-size: 0.94rem;
+  color: #475569;
+  line-height: 1.55;
+}
+
+.ec-exper-gate-btn {
+  padding: 12px 24px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
