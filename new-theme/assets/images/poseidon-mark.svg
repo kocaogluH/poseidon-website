@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <rect width="40" height="40" rx="10" fill="#102A43"/>
+  <rect x="0.75" y="0.75" width="38.5" height="38.5" rx="9.25" stroke="#147FC0" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Precision Geometric Trident -->
+  <path d="M20 8.5L23.2 13.5H16.8L20 8.5Z" fill="#FFFFFF"/>
+  <rect x="18.85" y="12.5" width="2.3" height="18.5" rx="1.15" fill="#FFFFFF"/>
+  <path d="M11.5 12.5L14.2 16.5H11.5V19.5C11.5 21.7091 13.2909 23.5 15.5 23.5H24.5C26.7091 23.5 28.5 21.7091 28.5 19.5V16.5H25.8L28.5 12.5L30.8 16.5H28.5" stroke="#147FC0" stroke-width="0"/>
+  <path d="M12.2 12L14.8 16.2H13.3V19.2C13.3 21.133 14.867 22.7 16.8 22.7H23.2C25.133 22.7 26.7 21.133 26.7 19.2V16.2H25.2L27.8 12L30.4 16.2H28.9V19.2C28.9 22.348 26.348 24.9 23.2 24.9H16.8C13.652 24.9 11.1 22.348 11.1 19.2V16.2H9.6L12.2 12Z" fill="#38BDF8"/>
+  <rect x="16.2" y="27.8" width="7.6" height="2" rx="1" fill="#147FC0"/>
+</svg>

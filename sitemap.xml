@@ -1,33 +1,342 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://xn--poseidonyazlm-ebcb.com/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://xn--poseidonyazlm-ebcb.com/tr/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/" />
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/" />
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/" />
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/" />
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/tr/products/exper-pro.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/products/exper-pro.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/products/exper-pro.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/products/exper-pro.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/products/exper-pro.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/products/exper-pro.html" />
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/en/products/exper-pro.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/products/exper-pro.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/products/exper-pro.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/products/exper-pro.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/products/exper-pro.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/products/exper-pro.html" />
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/ru/products/exper-pro.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/products/exper-pro.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/products/exper-pro.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/products/exper-pro.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/products/exper-pro.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/products/exper-pro.html" />
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/ar/products/exper-pro.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/products/exper-pro.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/products/exper-pro.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/products/exper-pro.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/products/exper-pro.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/products/exper-pro.html" />
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/tr/products/erp-pro.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/products/erp-pro.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/products/erp-pro.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/products/erp-pro.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/products/erp-pro.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/products/erp-pro.html" />
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/en/products/erp-pro.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/products/erp-pro.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/products/erp-pro.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/products/erp-pro.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/products/erp-pro.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/products/erp-pro.html" />
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/ru/products/erp-pro.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/products/erp-pro.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/products/erp-pro.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/products/erp-pro.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/products/erp-pro.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/products/erp-pro.html" />
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/ar/products/erp-pro.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/products/erp-pro.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/products/erp-pro.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/products/erp-pro.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/products/erp-pro.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/products/erp-pro.html" />
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/tr/products/finance.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/products/finance.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/products/finance.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/products/finance.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/products/finance.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/products/finance.html" />
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/en/products/finance.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/products/finance.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/products/finance.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/products/finance.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/products/finance.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/products/finance.html" />
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/ru/products/finance.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/products/finance.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/products/finance.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/products/finance.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/products/finance.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/products/finance.html" />
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/ar/products/finance.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/products/finance.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/products/finance.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/products/finance.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/products/finance.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/products/finance.html" />
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/tr/products/restaurant.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/products/restaurant.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/products/restaurant.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/products/restaurant.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/products/restaurant.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/products/restaurant.html" />
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/en/products/restaurant.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/products/restaurant.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/products/restaurant.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/products/restaurant.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/products/restaurant.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/products/restaurant.html" />
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/ru/products/restaurant.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/products/restaurant.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/products/restaurant.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/products/restaurant.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/products/restaurant.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/products/restaurant.html" />
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/ar/products/restaurant.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/products/restaurant.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/products/restaurant.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/products/restaurant.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/products/restaurant.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/products/restaurant.html" />
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/tr/demos/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/demos/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/demos/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/demos/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/demos/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/demos/" />
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/en/demos/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/demos/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/demos/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/demos/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/demos/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/demos/" />
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/ru/demos/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/demos/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/demos/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/demos/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/demos/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/demos/" />
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/ar/demos/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/demos/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/demos/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/demos/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/demos/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/demos/" />
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/tr/resources/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/resources/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/resources/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/resources/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/resources/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/resources/" />
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/en/resources/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/resources/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/resources/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/resources/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/resources/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/resources/" />
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/ru/resources/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/resources/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/resources/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/resources/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/resources/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/resources/" />
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/ar/resources/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://xn--poseidonyazlm-ebcb.com/tr/resources/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://xn--poseidonyazlm-ebcb.com/en/resources/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xn--poseidonyazlm-ebcb.com/ru/resources/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xn--poseidonyazlm-ebcb.com/ar/resources/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xn--poseidonyazlm-ebcb.com/tr/resources/" />
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xn--poseidonyazlm-ebcb.com/legacy/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://xn--poseidonyazlm-ebcb.com/exper-pro.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://xn--poseidonyazlm-ebcb.com/erp-pro.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://xn--poseidonyazlm-ebcb.com/on-muhasebe.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://xn--poseidonyazlm-ebcb.com/restoran.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.6</priority>
   </url>
 </urlset>

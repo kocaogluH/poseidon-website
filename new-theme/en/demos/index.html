@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="index, follow" />
+    <title>Poseidon Technologies | Software Experience Center</title>
+    <meta
+      name="description"
+      content="Interactive Software Experience Center for Poseidon Exper Pro, Poseidon ERP Pro, Poseidon Finance, and Poseidon Restaurant."
+    />
+    <link rel="canonical" href="https://xn--poseidonyazlm-ebcb.com/new-theme/en/demos/" />
+    <link rel="icon" type="image/svg+xml" href="../../assets/images/poseidon-mark.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../../css/demo-center.css" />
+  <link rel="stylesheet" href="../../css/i18n.css" />
+    <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="POSEIDON TECHNOLOGIES" />
+  <meta property="og:title" content="Poseidon Technologies | Software Experience Center" />
+  <meta property="og:description" content="Interactive live software demos for Poseidon Exper Pro, Poseidon ERP Pro, Poseidon Finance, and Poseidon Restaurant." />
+  <meta property="og:url" content="https://xn--poseidonyazlm-ebcb.com/new-theme/en/demos/" />
+  <meta property="og:image" content="https://xn--poseidonyazlm-ebcb.com/new-theme/assets/images/exper/exper-dashboard.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Poseidon Technologies | Software Experience Center" />
+  <meta name="twitter:description" content="Interactive live software demos for Poseidon Exper Pro, Poseidon ERP Pro, Poseidon Finance, and Poseidon Restaurant." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Poseidon Technologies Software Experience Center",
+    "url": "https://xn--poseidonyazlm-ebcb.com/new-theme/demos/",
+    "description": "Interactive live software demos for Poseidon Exper Pro, Poseidon ERP Pro, Poseidon Finance, and Poseidon Restaurant.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Poseidon Technologies"
+    }
+  }
+  </script>
+</head>
+  <body class="ec-body">
+    <!-- Top Experience Center Bar -->
+    <header class="ec-topbar">
+      <div class="ec-shell ec-topbar-inner">
+        <div class="ec-brand-group">
+          <a href="../index.html#home" class="ec-brand" aria-label="Poseidon Technologies Home">
+            <img src="../../assets/images/poseidon-mark.svg" alt="" width="36" height="36" class="ec-brand-mark" / decoding="async">
+            <span class="ec-brand-text">
+              <span class="ec-brand-primary">POSEIDON</span>
+              <span class="ec-brand-sub" data-i18n="ecBrandSub">EXPERIENCE CENTER</span>
+            </span>
+          </a>
+          <a href="../index.html#products" class="ec-back-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M19 12H5M12 19l-7-7 7-7" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span data-i18n="ecBackHome">Site</span>
+          </a>
+        </div>
+
+        <!-- 4-Software Fast Switcher -->
+        <nav class="ec-app-switcher" role="tablist" aria-label="Live Software Switcher">
+          <button type="button" class="ec-app-tab is-active" role="tab" aria-selected="true" data-app-tab="exper">
+            <span class="ec-tab-dot" aria-hidden="true"></span>
+            <span>Exper Pro</span>
+          </button>
+          <button type="button" class="ec-app-tab" role="tab" aria-selected="false" data-app-tab="erp">
+            <span class="ec-tab-dot" aria-hidden="true"></span>
+            <span>ERP Pro</span>
+          </button>
+          <button type="button" class="ec-app-tab" role="tab" aria-selected="false" data-app-tab="finance">
+            <span class="ec-tab-dot" aria-hidden="true"></span>
+            <span data-i18n="tabFinance">Finance</span>
+          </button>
+          <button type="button" class="ec-app-tab" role="tab" aria-selected="false" data-app-tab="restaurant">
+            <span class="ec-tab-dot" aria-hidden="true"></span>
+            <span data-i18n="tabRestaurant">Restaurant</span>
+          </button>
+        </nav>
+
+        <div class="ec-top-actions">
+          <div class="ec-lang-toggle" role="group" aria-label="Language Selector">
+            <button type="button" class="ec-lang-btn" data-lang-switch="tr" aria-pressed="false">TR</button>
+            <button type="button" class="ec-lang-btn is-active" data-lang-switch="en" aria-pressed="true">EN</button>
+          </div>
+          <button type="button" class="ec-icon-btn" id="ecResetBtn" title="Reset current demo">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="1 4 1 10 7 10" />
+              <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10" />
+            </svg>
+            <span class="ec-hide-sm" data-i18n="ecReset">Reset Demo</span>
+          </button>
+          <button type="button" class="ec-icon-btn" id="ecFullscreenBtn" title="Toggle fullscreen workspace">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="15 3 21 3 21 9" />
+              <polyline points="9 21 3 21 3 15" />
+              <line x1="21" y1="3" x2="14" y2="10" />
+              <line x1="3" y1="21" x2="10" y2="14" />
+            </svg>
+            <span class="ec-hide-sm" data-i18n="ecFullscreen">Fullscreen</span>
+          </button>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="ec-primary-btn" id="ecTopQuoteBtn" data-i18n="ecQuoteBtn">Request Quote</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="ec-main">
+      <div class="ec-shell">
+        <!-- Compact Active Software Context Strip -->
+        <section class="ec-context-bar" aria-label="Active Software Details">
+          <div class="ec-context-left">
+            <span class="ec-context-badge" id="ecContextBadge">Automotive Expertise</span>
+            <div class="ec-context-info">
+              <h1 id="ecContextTitle">Poseidon Exper Pro</h1>
+              <p id="ecContextDesc">
+                White-label digital automotive inspection, 18-point chassis CAD, Airbag SRS, and QR-verified A4 PDF reporting.
+              </p>
+            </div>
+          </div>
+          <div class="ec-context-right">
+            <a href="../products/exper-pro.html" class="ec-btn" id="ecOverviewLink" data-i18n="ecProductPage">Product Details</a>
+            <a href="../resources/index.html" class="ec-btn" data-i18n="ecResources">Resources</a>
+            <a href="../../../kataloglar/Poseidon_Exper_Pro_Sunum.pdf" target="_blank" rel="noopener" class="ec-btn" id="ecCatalogLink" data-i18n="ecPdfCatalog">PDF Catalog</a>
+            <a href="../../../demos/exper-pro/index.html" target="_blank" rel="noopener noreferrer" class="ec-btn ec-btn-ocean" id="ecNewTabLink" style="display: inline-flex;" data-i18n="ecOpenNewTab">Open in New Tab ↗</a>
+          </div>
+        </section>
+
+        <!-- Wide Live Workspace Stage -->
+        <section class="ec-stage" id="ecStage" aria-label="Interactive Software Workspace">
+          <div class="ec-fs-exit-bar">
+            <strong id="ecFsTitle">Poseidon Exper Pro — Fullscreen Workspace</strong>
+            <button type="button" class="ec-btn" id="ecExitFsBtn" data-i18n="ecExitFs">Exit Fullscreen (Esc)</button>
+          </div>
+
+          <!-- 1. POSEIDON EXPER PRO -->
+          <div class="ec-app-panel is-active" id="ec-panel-exper" role="tabpanel">
+            <div class="ec-exper-wrap" id="ecExperWrap">
+              <div class="ec-exper-gate" id="ecExperGate">
+                <img src="../../assets/images/exper/exper-dashboard.webp" alt="Poseidon Exper Pro Dashboard" width="1440" height="940" class="ec-exper-gate-img" />
+                <div class="ec-exper-gate-body">
+                  <h2 data-i18n="ecExperGateTitle">Poseidon Exper Pro Live Web Demo</h2>
+                  <p data-i18n="ecExperGateDesc">Interactively explore 5 body templates, 18-point chassis CAD, 12-point Airbag SRS, and White-Label A4 PDF reports.</p>
+                  <button type="button" class="ec-primary-btn ec-exper-gate-btn" id="ecLaunchExperBtn" data-i18n="ecExperGateBtn">Launch Live Demo</button>
+                </div>
+              </div>
+              <div class="ec-exper-loader is-hidden" id="ecExperLoader">
+                <div class="ec-spinner"></div>
+                <span data-i18n="ecExperLoading">Loading Poseidon Exper Pro interactive workspace...</span>
+              </div>
+              <iframe
+                id="ecExperFrame"
+                class="ec-exper-iframe"
+                data-src="../../../demos/exper-pro/index.html?v=20261209c"
+                title="Poseidon Exper Pro Live Demo"
+              ></iframe>
+            </div>
+          </div>
+
+          <!-- 2. POSEIDON ERP PRO -->
+          <div class="ec-app-panel" id="ec-panel-erp" role="tabpanel">
+            <div class="ec-ws-header">
+              <div class="ec-ws-tabs" id="erpSubTabs">
+                <button type="button" class="ec-ws-tab is-active" data-view="erp-movements" data-i18n="erpTab1">Stock Movements &amp; Barcode</button>
+                <button type="button" class="ec-ws-tab" data-view="erp-products" data-i18n="erpTab2">Product Catalog &amp; Excel</button>
+                <button type="button" class="ec-ws-tab" data-view="erp-pos" data-i18n="erpTab3">Fast POS Checkout</button>
+                <button type="button" class="ec-ws-tab" data-view="erp-count" data-i18n="erpTab4">Inventory Count</button>
+                <button type="button" class="ec-ws-tab" data-view="erp-reports" data-i18n="erpTab5">Warehouse Reports</button>
+                <button type="button" class="ec-ws-tab" data-view="erp-settings" data-i18n="erpTab6">Settings</button>
+              </div>
+              <div class="ec-ws-stats">
+                <span class="ec-stat-pill"><span data-i18n="erpStatSkus">SKUs:</span> <strong id="erpStatSkuVal">8</strong></span>
+                <span class="ec-stat-pill is-warn"><span data-i18n="erpStatCrit">Critical:</span> <strong id="erpStatCritVal">2</strong></span>
+                <button type="button" class="ec-btn" id="erpSoundBtn" data-i18n="erpSoundOn">Sound: On</button>
+              </div>
+            </div>
+
+            <div class="ec-ws-body">
+              <!-- ERP View 1: Barcode Movements -->
+              <div class="ec-ws-view is-active" id="erp-movements">
+                <div class="ec-scan-box">
+                  <div class="ec-scan-row">
+                    <input
+                      type="text"
+                      id="erpScanInput"
+                      class="ec-input"
+                      placeholder="Type or scan barcode (e.g. 8690112) and press Enter..."
+                      data-i18n-placeholder="erpScanPh"
+                      autocomplete="off"
+                    />
+                    <button type="button" class="ec-btn ec-btn-primary" id="erpScanBtn" data-i18n="erpScanBtn">Scan Barcode</button>
+                  </div>
+                  <div class="ec-chips">
+                    <button type="button" class="ec-chip-btn" data-barcode="8690112"><span data-i18n="erpChip1">Packing Tape</span> <code>8690112</code></button>
+                    <button type="button" class="ec-chip-btn" data-barcode="8690245"><span data-i18n="erpChip2">Steel Bolt</span> <code>8690245</code></button>
+                    <button type="button" class="ec-chip-btn" data-barcode="8690389"><span data-i18n="erpChip3">Cleaner 5L</span> <code>8690389</code></button>
+                    <button type="button" class="ec-chip-btn" data-barcode="8690512"><span data-i18n="erpChip4">Olive Oil 5L</span> <code>8690512</code></button>
+                    <button type="button" class="ec-chip-btn" data-barcode="8690678"><span data-i18n="erpChip5">Bearing 6204</span> <code>8690678</code></button>
+                  </div>
+                </div>
+
+                <div class="ec-table-wrap">
+                  <table class="ec-table">
+                    <thead>
+                      <tr>
+                        <th data-i18n="thBarcode">Barcode</th>
+                        <th data-i18n="thProduct">Product Name</th>
+                        <th data-i18n="thRack">Rack / Zone</th>
+                        <th data-i18n="thQty">Quantity</th>
+                        <th data-i18n="thUnitPrice">Unit Price</th>
+                        <th data-i18n="thTotal">Total</th>
+                        <th data-i18n="thAction">Action</th>
+                      </tr>
+                    </thead>
+                    <tbody id="erpMovementBody"></tbody>
+                  </table>
+                </div>
+
+                <div class="ec-footer-summary">
+                  <div class="ec-btn-row">
+                    <button type="button" class="ec-btn" id="erpLabelPreviewBtn" data-i18n="erpBtnLabel">Preview Barcode Label</button>
+                    <button type="button" class="ec-btn" id="erpClearMovBtn" data-i18n="erpBtnClear">Clear List</button>
+                    <button type="button" class="ec-btn ec-btn-primary" id="erpSaveMovBtn" data-i18n="erpBtnSave">Save Stock Movement</button>
+                  </div>
+                  <div class="ec-totals">
+                    <span><span data-i18n="erpLines">Lines:</span> <strong id="erpTotalLines">0</strong></span>
+                    <span><span data-i18n="erpTotalQty">Total Qty:</span> <strong id="erpTotalQty">0</strong></span>
+                    <span class="is-price"><span data-i18n="erpTotalAmt">Total:</span> <strong id="erpTotalAmt">₺0.00</strong></span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- ERP View 2: Products & Excel -->
+              <div class="ec-ws-view" id="erp-products">
+                <div class="ec-toolbar">
+                  <div>
+                    <h2 data-i18n="erpProdTitle">Warehouse Product Catalog</h2>
+                    <p data-i18n="erpProdSub">Filter by barcode, name or rack; import/export UTF-8 .csv files.</p>
+                  </div>
+                  <div class="ec-btn-row">
+                    <button type="button" class="ec-btn" id="erpExportCsvBtn" data-i18n="erpBtnExport">Export CSV</button>
+                    <button type="button" class="ec-btn" id="erpImportOpenBtn" data-i18n="erpBtnImport">Import CSV (UTF-8)</button>
+                    <button type="button" class="ec-btn ec-btn-primary" id="erpNewProdBtn" data-i18n="erpBtnNew">+ New Product</button>
+                  </div>
+                </div>
+
+                <div class="ec-btn-row" style="margin-bottom: 14px;">
+                  <input type="text" id="erpProdSearch" class="ec-input" style="flex: 1; min-width: 220px;" placeholder="Search product, barcode, or rack..." data-i18n-placeholder="erpSearchPh" />
+                  <select id="erpProdCat" class="ec-select">
+                    <option value="all" data-i18n="catAll">All Categories</option>
+                    <option value="Ambalaj" data-i18n="catPack">Packaging</option>
+                    <option value="Hırdavat" data-i18n="catHard">Hardware</option>
+                    <option value="Kimyasal" data-i18n="catChem">Chemicals</option>
+                    <option value="Gıda" data-i18n="catFood">Food &amp; Liquid</option>
+                  </select>
+                </div>
+
+                <div class="ec-table-wrap">
+                  <table class="ec-table">
+                    <thead>
+                      <tr>
+                        <th data-i18n="thBarcode">Barcode</th>
+                        <th data-i18n="thProduct">Product Name</th>
+                        <th data-i18n="thCat">Category</th>
+                        <th data-i18n="thRack">Rack / Zone</th>
+                        <th data-i18n="thStock">Stock Status</th>
+                        <th data-i18n="thUnitPrice">Unit Price</th>
+                        <th data-i18n="thAction">Action</th>
+                      </tr>
+                    </thead>
+                    <tbody id="erpProductsBody"></tbody>
+                  </table>
+                </div>
+              </div>
+
+              <!-- ERP View 3: Fast POS -->
+              <div class="ec-ws-view" id="erp-pos">
+                <div class="ec-split-grid">
+                  <div class="ec-panel-card">
+                    <div class="ec-toolbar" style="margin-bottom: 10px;">
+                      <h2 data-i18n="erpCartTitle">POS Cart (#01)</h2>
+                      <strong id="erpPosTotal" style="color: var(--ec-ocean); font-size: 1.15rem;">₺0.00</strong>
+                    </div>
+                    <div id="erpPosCartList" style="display: flex; flex-direction: column; gap: 8px; min-height: 220px; margin-bottom: 14px;"></div>
+                    <div class="ec-btn-row">
+                      <button type="button" class="ec-btn ec-btn-primary erp-pay-btn" data-method="cash" data-i18n="payCash">Cash</button>
+                      <button type="button" class="ec-btn ec-btn-ocean erp-pay-btn" data-method="card" data-i18n="payCard">Credit Card</button>
+                      <button type="button" class="ec-btn erp-pay-btn" data-method="account" data-i18n="payAccount">Open Account</button>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="ec-tiles-grid" id="erpPosTiles"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- ERP View 4: Inventory Count -->
+              <div class="ec-ws-view" id="erp-count">
+                <div class="ec-toolbar">
+                  <div>
+                    <h2 data-i18n="erpCountTitle">Physical Inventory Reconciliation</h2>
+                    <p data-i18n="erpCountSub">Compare system stock against physical counts and sync differences.</p>
+                  </div>
+                  <button type="button" class="ec-btn ec-btn-primary" id="erpConfirmCountBtn" data-i18n="erpConfirmCount">Approve &amp; Sync Count</button>
+                </div>
+                <div class="ec-table-wrap">
+                  <table class="ec-table">
+                    <thead>
+                      <tr>
+                        <th data-i18n="thBarcode">Barcode</th>
+                        <th data-i18n="thProduct">Product Name</th>
+                        <th data-i18n="thRack">Rack / Zone</th>
+                        <th data-i18n="thSysStock">System Stock</th>
+                        <th data-i18n="thPhysCount">Physical Count</th>
+                        <th data-i18n="thDiff">Variance</th>
+                      </tr>
+                    </thead>
+                    <tbody id="erpCountBody"></tbody>
+                  </table>
+                </div>
+              </div>
+
+              <!-- ERP View 5: Reports -->
+              <div class="ec-ws-view" id="erp-reports">
+                <div class="ec-toolbar">
+                  <div>
+                    <h2 data-i18n="erpRepTitle">Warehouse Volume &amp; Valuation</h2>
+                    <p data-i18n="erpRepSub">Live inventory metrics calculated from current stock data.</p>
+                  </div>
+                  <div class="ec-btn-row">
+                    <button type="button" class="ec-btn ec-btn-primary" id="erpRepExportBtn" data-i18n="erpRepExcel">Export Report (CSV)</button>
+                    <button type="button" class="ec-btn" id="erpRepPdfBtn" data-i18n="erpRepPdf">PDF Summary</button>
+                  </div>
+                </div>
+                <div class="ec-kpi-grid" id="erpReportKpis"></div>
+              </div>
+
+              <!-- ERP View 6: Settings -->
+              <div class="ec-ws-view" id="erp-settings">
+                <div class="ec-toolbar">
+                  <div>
+                    <h2 data-i18n="erpSetTitle">Hardware &amp; Inventory Rules</h2>
+                    <p data-i18n="erpSetSub">Configure barcode scanner mode, thermal printer, and stock thresholds.</p>
+                  </div>
+                  <button type="button" class="ec-btn ec-btn-primary" id="erpSaveSetBtn" data-i18n="erpSaveSet">Save Settings</button>
+                </div>
+                <div class="ec-banks-grid">
+                  <div class="ec-bank-card">
+                    <span data-i18n="setScanner">Barcode Scanner Mode</span>
+                    <select class="ec-select" style="width: 100%;">
+                      <option>USB HID Keyboard Emulation</option>
+                      <option>Virtual COM Port</option>
+                      <option>Bluetooth Handheld Terminal</option>
+                    </select>
+                  </div>
+                  <div class="ec-bank-card">
+                    <span data-i18n="setPrinter">Thermal Label Printer</span>
+                    <select class="ec-select" style="width: 100%;">
+                      <option>Zebra ZD220 (203 DPI)</option>
+                      <option>Xprinter XP-420B</option>
+                      <option>Epson TM-T20</option>
+                    </select>
+                  </div>
+                  <div class="ec-bank-card">
+                    <span data-i18n="setLimit">Critical Stock Alert Limit</span>
+                    <input type="number" class="ec-input" value="15" style="width: 100%;" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. POSEIDON FINANCE -->
+          <div class="ec-app-panel" id="ec-panel-finance" role="tabpanel">
+            <div class="ec-ws-header">
+              <div class="ec-ws-tabs" id="finSubTabs">
+                <button type="button" class="ec-ws-tab is-active" data-view="fin-overview" data-i18n="finTab1">Financial Overview</button>
+                <button type="button" class="ec-ws-tab" data-view="fin-invoices" data-i18n="finTab2">E-Invoice &amp; Billing</button>
+                <button type="button" class="ec-ws-tab" data-view="fin-accounts" data-i18n="finTab3">Customer Ledgers</button>
+                <button type="button" class="ec-ws-tab" data-view="fin-banks" data-i18n="finTab4">Cash &amp; Banks</button>
+              </div>
+              <div class="ec-ws-stats">
+                <span class="ec-stat-pill is-ok"><span data-i18n="finStatCash">Cash &amp; Bank:</span> <strong id="finStatCashVal">₺0.00</strong></span>
+                <span class="ec-stat-pill is-warn"><span data-i18n="finStatPending">Pending:</span> <strong id="finStatPendVal">₺0.00</strong></span>
+              </div>
+            </div>
+
+            <div class="ec-ws-body">
+              <div class="ec-ws-view is-active" id="fin-overview">
+                <div class="ec-kpi-grid" id="finKpiGrid"></div>
+                <div class="ec-inline-form">
+                  <input type="text" id="finTxDesc" class="ec-input" placeholder="Transaction description..." data-i18n-placeholder="finTxPh" />
+                  <input type="number" id="finTxAmount" class="ec-input" placeholder="Amount (₺)" min="1" data-i18n-placeholder="finAmtPh" />
+                  <select id="finTxType" class="ec-select">
+                    <option value="income" data-i18n="finIncome">Income (+)</option>
+                    <option value="expense" data-i18n="finExpense">Expense (-)</option>
+                  </select>
+                  <button type="button" class="ec-btn ec-btn-primary" id="finAddTxBtn" data-i18n="finAddTx">Add Entry</button>
+                </div>
+                <div class="ec-table-wrap">
+                  <table class="ec-table">
+                    <thead>
+                      <tr>
+                        <th data-i18n="thDate">Date</th>
+                        <th data-i18n="thDesc">Description</th>
+                        <th data-i18n="thType">Type</th>
+                        <th data-i18n="thAmount">Amount</th>
+                      </tr>
+                    </thead>
+                    <tbody id="finTxBody"></tbody>
+                  </table>
+                </div>
+              </div>
+
+              <div class="ec-ws-view" id="fin-invoices">
+                <div class="ec-split-grid">
+                  <div class="ec-panel-card" style="display: flex; flex-direction: column; gap: 12px;">
+                    <h2 data-i18n="finInvTitle" style="font-size: 1rem;">Issue Quick E-Invoice</h2>
+                    <select id="finInvClient" class="ec-select"></select>
+                    <input type="text" id="finInvItem" class="ec-input" placeholder="Service or product item..." data-i18n-placeholder="finInvItemPh" />
+                    <input type="number" id="finInvNet" class="ec-input" value="12500" min="1" />
+                    <div style="display: flex; justify-content: space-between; font-size: 0.86rem;">
+                      <span data-i18n="finVatTotal">Total incl. 20% VAT:</span>
+                      <strong id="finInvGrand" style="color: var(--ec-ocean);">₺15,000.00</strong>
+                    </div>
+                    <button type="button" class="ec-btn ec-btn-primary" id="finCreateInvBtn" data-i18n="finCreateInv">Issue E-Invoice</button>
+                  </div>
+                  <div class="ec-table-wrap">
+                    <table class="ec-table">
+                      <thead>
+                        <tr>
+                          <th data-i18n="thInvNo">Invoice No</th>
+                          <th data-i18n="thClient">Customer</th>
+                          <th data-i18n="thAmount">Amount</th>
+                          <th data-i18n="thStatus">Status</th>
+                          <th data-i18n="thAction">Action</th>
+                        </tr>
+                      </thead>
+                      <tbody id="finInvBody"></tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ec-ws-view" id="fin-accounts">
+                <div style="margin-bottom: 14px;">
+                  <input type="text" id="finClientSearch" class="ec-input" style="width: 100%; max-width: 420px;" placeholder="Search customer or tax ID..." data-i18n-placeholder="finSearchPh" />
+                </div>
+                <div class="ec-table-wrap">
+                  <table class="ec-table">
+                    <thead>
+                      <tr>
+                        <th data-i18n="thClient">Customer</th>
+                        <th data-i18n="thTaxNo">Tax ID</th>
+                        <th data-i18n="thBalance">Balance</th>
+                        <th data-i18n="thAction">Action</th>
+                      </tr>
+                    </thead>
+                    <tbody id="finClientsBody"></tbody>
+                  </table>
+                </div>
+              </div>
+
+              <div class="ec-ws-view" id="fin-banks">
+                <div class="ec-banks-grid" id="finBanksGrid"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. POSEIDON RESTAURANT -->
+          <div class="ec-app-panel" id="ec-panel-restaurant" role="tabpanel">
+            <div class="ec-ws-header">
+              <div class="ec-ws-tabs" id="resSubTabs">
+                <button type="button" class="ec-ws-tab is-active" data-view="res-tables" data-i18n="resTab1">Floor Plan &amp; Orders</button>
+                <button type="button" class="ec-ws-tab" data-view="res-kds" data-i18n="resTab2">Kitchen Display (KDS)</button>
+                <button type="button" class="ec-ws-tab" data-view="res-menu" data-i18n="resTab3">Menu &amp; Availability</button>
+                <button type="button" class="ec-ws-tab" data-view="res-reports" data-i18n="resTab4">End-of-Day Z Report</button>
+              </div>
+              <div class="ec-ws-stats">
+                <span class="ec-stat-pill"><span data-i18n="resStatOpen">Open Tables:</span> <strong id="resStatOpenVal">0 / 8</strong></span>
+                <span class="ec-stat-pill is-warn"><span data-i18n="resStatKds">Kitchen Queue:</span> <strong id="resStatKdsVal">0</strong></span>
+                <span class="ec-stat-pill is-ok"><span data-i18n="resStatRev">Daily Turnover:</span> <strong id="resStatRevVal">₺0.00</strong></span>
+              </div>
+            </div>
+
+            <div class="ec-ws-body">
+              <div class="ec-ws-view is-active" id="res-tables">
+                <div class="ec-split-grid ec-res-split">
+                  <div class="ec-tables-grid" id="resTablesGrid"></div>
+                  <div class="ec-panel-card" style="display: flex; flex-direction: column; gap: 12px;">
+                    <div class="ec-toolbar" style="margin-bottom: 0;">
+                      <h2 id="resSelTitle">M-01</h2>
+                      <span class="ec-badge info" id="resSelStatus">-</span>
+                    </div>
+                    <div class="ec-chips" id="resQuickMenu"></div>
+                    <div id="resOrderItems" style="display: flex; flex-direction: column; gap: 8px; min-height: 150px;"></div>
+                    <div style="display: flex; justify-content: space-between; padding-top: 10px; border-top: 1px solid var(--ec-border);">
+                      <strong data-i18n="resOrderTotal">Check Total:</strong>
+                      <strong id="resOrderTotalVal" style="color: var(--ec-ocean); font-size: 1.15rem;">₺0.00</strong>
+                    </div>
+                    <div class="ec-btn-row">
+                      <button type="button" class="ec-btn" id="resSendKdsBtn" data-i18n="resBtnKds">Send to Kitchen</button>
+                      <button type="button" class="ec-btn" id="resBillBtn" data-i18n="resBtnBill">Request Bill</button>
+                      <button type="button" class="ec-btn ec-btn-primary" id="resCashBtn" data-i18n="resBtnCash">Close Cash</button>
+                      <button type="button" class="ec-btn ec-btn-ocean" id="resCardBtn" data-i18n="resBtnCard">Close Card</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ec-ws-view" id="res-kds">
+                <div class="ec-kds-grid" id="resKdsGrid"></div>
+              </div>
+
+              <div class="ec-ws-view" id="res-menu">
+                <div class="ec-table-wrap">
+                  <table class="ec-table">
+                    <thead>
+                      <tr>
+                        <th data-i18n="thProduct">Product Name</th>
+                        <th data-i18n="thCat">Category</th>
+                        <th data-i18n="thUnitPrice">Unit Price</th>
+                        <th data-i18n="thStatus">Status</th>
+                        <th data-i18n="thAction">Action</th>
+                      </tr>
+                    </thead>
+                    <tbody id="resMenuBody"></tbody>
+                  </table>
+                </div>
+              </div>
+
+              <div class="ec-ws-view" id="res-reports">
+                <div class="ec-kpi-grid" id="resReportKpis"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Real Desktop Interface Highlight Strip -->
+        <section class="ec-ref-strip" aria-label="Production Desktop Reference">
+          <div class="ec-ref-meta">
+            <img src="../../assets/images/exper/exper-dashboard.webp" alt="Desktop application reference" class="ec-ref-thumb" id="ecRefThumb" width="1440" height="940" decoding="async" />
+            <div>
+              <strong id="ecRefTitle" data-i18n="ecRefTitle">Production Desktop Edition</strong>
+              <span id="ecRefDesc" data-i18n="ecRefDesc">Inspect real desktop screenshots, technical modules, and licensing options on the product page.</span>
+            </div>
+          </div>
+          <div class="ec-btn-row">
+            <a href="../products/exper-pro.html#interface" class="ec-btn" id="ecRefGalleryLink" data-i18n="ecViewGallery">View Desktop Screenshots</a>
+            <a href="../products/exper-pro.html#quote" class="ec-btn ec-btn-primary" id="ecRefQuoteLink" data-i18n="ecQuoteBtn">Request Quote</a>
+          </div>
+        </section>
+
+        <!-- Visible Demo Data Privacy Notice -->
+        <div class="ec-privacy-bar" role="note">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          </svg>
+          <span data-i18n="ecPrivacyNotice">Notice: Interactive demos are for browser evaluation only; do not enter real personal or customer data until separate-origin isolation is enabled.</span>
+        </div>
+      </div>
+    </main>
+
+    <!-- Excel Import Modal -->
+    <div class="ec-modal" id="ecExcelModal" role="dialog" aria-modal="true" hidden>
+      <div class="ec-modal-card">
+        <div class="ec-modal-head">
+          <h3 data-i18n="excelTitle">Bulk Product Import (UTF-8 CSV)</h3>
+          <button type="button" class="ec-btn" id="ecExcelCloseBtn">&times;</button>
+        </div>
+        <div class="ec-dropzone" id="ecExcelDrop">
+          <input type="file" id="ecExcelFileInput" accept=".csv" style="display: none;" />
+          <strong data-i18n="excelDrop">Click to select a .csv (UTF-8) file</strong>
+        </div>
+        <div class="ec-btn-row">
+          <button type="button" class="ec-btn ec-btn-primary" id="ecExcelSimBtn" data-i18n="excelSim">Import 8 Sample Items</button>
+          <button type="button" class="ec-btn" id="ecExcelTplBtn" data-i18n="excelTpl">Download CSV Template</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Thermal Barcode Label Modal -->
+    <div class="ec-modal" id="ecLabelModal" role="dialog" aria-modal="true" hidden>
+      <div class="ec-modal-card">
+        <div class="ec-modal-head">
+          <h3 data-i18n="labelTitle">Thermal Barcode Label Preview</h3>
+          <button type="button" class="ec-btn" id="ecLabelCloseBtn">&times;</button>
+        </div>
+        <div class="ec-thermal-box">
+          <strong>POSEIDON TECHNOLOGIES</strong>
+          <div class="ec-barcode-bars" aria-hidden="true">
+            <span style="width: 3px;"></span><span style="width: 1px;"></span><span style="width: 4px;"></span>
+            <span style="width: 2px;"></span><span style="width: 3px;"></span><span style="width: 1px;"></span>
+            <span style="width: 5px;"></span><span style="width: 2px;"></span><span style="width: 3px;"></span>
+            <span style="width: 2px;"></span><span style="width: 4px;"></span><span style="width: 1px;"></span>
+          </div>
+          <code id="ecLblCode">8690112</code>
+          <div style="margin-top: 10px; font-size: 0.85rem; text-align: left;">
+            <div><strong data-i18n="thProduct">Product Name</strong> <span id="ecLblName">-</span></div>
+            <div><strong data-i18n="thRack">Rack / Zone</strong> <span id="ecLblLoc">-</span></div>
+            <div><strong data-i18n="thUnitPrice">Unit Price</strong> <span id="ecLblPrice">-</span></div>
+          </div>
+        </div>
+        <div class="ec-btn-row">
+          <button type="button" class="ec-btn ec-btn-primary" id="ecLabelPrintBtn" data-i18n="labelPrint">Print Label</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="ec-toast" id="ecToast" role="status" aria-live="polite"></div>
+
+    <script>(function(){var s=["tr","en","ru","ar"],l=null;try{var v=localStorage.getItem("poseidon_tech_lang");if(v&&s.indexOf(v)!==-1)l=v;}catch(e){}if(!l){var n=(navigator.languages&&navigator.languages.length)?navigator.languages:[navigator.language||"tr"];for(var i=0;i<n.length;i++){var b=String(n[i]||"").toLowerCase().split(/[-_]/)[0];if(s.indexOf(b)!==-1){l=b;break;}}}l=l||"tr";l="en";document.documentElement.lang="en";document.documentElement.dir="ltr";document.write('<script src="../../js/locales/'+l+'.js" defer><\/script>');})();</script>
+  <script src="../../js/i18n.js" defer></script>
+  <script src="../../js/demo-center.js" defer></script>
+  </body>
+</html>
