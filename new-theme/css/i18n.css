@@ -602,3 +602,51 @@ html[lang="ru"] .doc-card-title {
   cursor: pointer;
 }
 
+/* ---------- 6. Phase 8.1 Corporate Logo Family Integration ---------- */
+.brand-logo-img {
+  display: block;
+  width: 230px;
+  height: auto;
+  aspect-ratio: 520 / 173;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.footer-brand .brand-logo-img {
+  width: 230px;
+  height: auto;
+}
+
+.ec-brand .brand-logo-img {
+  width: 156px;
+  height: auto;
+}
+
+@media (max-width: 1080px) {
+  .brand-logo-img {
+    width: 188px;
+  }
+  html[lang="ru"] .brand-logo-img {
+    width: 164px;
+  }
+}
+
+@media (max-width: 768px) {
+  .brand-logo-img {
+    width: 165px;
+  }
+  .ec-brand .brand-logo-img {
+    width: 136px;
+  }
+}
+
+@media (max-width: 380px) {
+  .brand-logo-img {
+    width: 150px;
+  }
+}
+
+html[dir="rtl"] .brand-logo-img {
+  transform: none !important;
+}
+

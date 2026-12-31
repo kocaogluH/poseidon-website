@@ -103,6 +103,13 @@ function prerenderHtml(baseHtml, dict, lang, page) {
     html = html.replace(/(<meta\s+name="twitter:description"\s+content=")[^"]*(")/i, `$1${escapeAttr(descText)}$2`);
   }
 
+  // 2b. Swap brand logo & OG image for Turkish vs International (EN/RU/AR)
+  if (lang === "tr") {
+    html = html.replace(/poseidon-technologies-(light|dark)\.webp/g, "poseidon-yazilim-$1.webp");
+    html = html.replace(/alt="Poseidon Technologies"/g, 'alt="Poseidon Yazılım"');
+    html = html.replace(/og-brand-en\.png/g, "og-brand-tr.png");
+  }
+
   const protoUrl = `https://xn--poseidonyazlm-ebcb.com/new-theme/${lang}/${page.canonSuffix}`;
   html = html.replace(/(<link\s+rel="canonical"\s+href=")[^"]*(")/i, `$1${protoUrl}$2`);
   html = html.replace(/(<meta\s+property="og:url"\s+content=")[^"]*(")/i, `$1${protoUrl}$2`);

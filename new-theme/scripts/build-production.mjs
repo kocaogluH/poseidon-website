@@ -83,6 +83,13 @@ function rewriteForProd(baseHtml, dict, lang, page, isRootHome = false) {
     html = html.replace(/(<meta\s+name="twitter:description"\s+content=")[^"]*(")/i, `$1${escapeAttr(descText)}$2`);
   }
 
+  // 2b. Swap brand logo & OG image for Turkish vs International (EN/RU/AR)
+  if (lang === "tr") {
+    html = html.replace(/poseidon-technologies-(light|dark)\.webp/g, "poseidon-yazilim-$1.webp");
+    html = html.replace(/alt="Poseidon Technologies"/g, 'alt="Poseidon Yazılım"');
+    html = html.replace(/og-brand-en\.png/g, "og-brand-tr.png");
+  }
+
   // 3. Canonical, og:url, hreflang + x-default
   const canonicalUrl = `${DOMAIN}/${lang}/${page.urlPath}`;
   html = html.replace(/(<link\s+rel="canonical"\s+href=")[^"]*(")/i, `$1${canonicalUrl}$2`);
