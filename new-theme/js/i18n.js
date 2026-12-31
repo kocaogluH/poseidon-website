@@ -261,6 +261,19 @@
     }
   }
 
+  function syncBrandLogos(lang) {
+    var isTr = lang === "tr";
+    var base = isTr ? "poseidon-yazilim" : "poseidon-technologies";
+    var alt = isTr ? "Poseidon Yazılım" : "Poseidon Technologies";
+    document.querySelectorAll("img[data-pt-logo]").forEach(function (img) {
+      var tone = img.getAttribute("data-pt-logo") === "dark" ? "dark" : "light";
+      var curr = img.getAttribute("src") || "";
+      var next = curr.replace(/poseidon-(?:yazilim|technologies)-(?:light|dark)\.(webp|png)/i, base + "-" + tone + ".$1");
+      if (next !== curr) img.setAttribute("src", next);
+      img.setAttribute("alt", alt);
+    });
+  }
+
   function syncDropdownUI(lang) {
     var meta = LANG_META[lang] || LANG_META.tr;
     document.querySelectorAll(".pt-lang-dropdown").forEach(function (dd) {
@@ -342,6 +355,7 @@
     var dict = getDict(activeScope, activeSubKey, normalized);
     if (!opts.skipDom && !(opts.initial && document.documentElement.getAttribute("data-pt-static") === normalized)) {
       applyDomTranslations(dict);
+      syncBrandLogos(normalized);
     }
     syncDropdownUI(normalized);
 
